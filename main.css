@@ -1,0 +1,55 @@
+/*main style sheet*/
+/*Color Palette:
+Main Color: #abd2f7
+Accent Color: #FAF7F2 
+Background Color: #5D3A66
+Text Color: lightpink*/
+
+/*use 5.6 in text book */
+
+/* Font Choices:
+   Heading Font: IBM Plex Serif
+   Body Font: Montserrat
+
+   courier new
+   monospace is font family 
+*/
+
+:root{
+   --main-bg-color: #5D3A66;
+   --link-color: lightpink;
+   --text-color: #abd2f7;
+
+}
+
+body{
+   background-color:var(--main-bg-color);
+   color:var(--text-color);
+   text-align: center;
+   font-family:Arial, Helvetica, sans-serif;
+
+}
+
+a{
+   color: var(--link-color);
+}
+
+nav ul {
+   display: flex;
+   gap: 20px;
+   list-style-type: none;
+   justify-content: center;
+}
+
+ul{
+   list-style-type: none;
+   text-align: left;
+}
+
+p{
+   text-align:left;
+}
+
+.center-text{
+   text-align:center;
+}
